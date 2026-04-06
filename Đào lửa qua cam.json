@@ -6914,7 +6914,7 @@
     {
       "name": "genderSelect",
       "type": "number",
-      "value": 0
+      "value": 1
     },
     {
       "name": "setting",
@@ -31718,7 +31718,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "fence",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -31890,6 +31889,15 @@
                     "setting.Sound",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "ResetObjectTimer"
+                  },
+                  "parameters": [
+                    "fence",
+                    "\"damage\""
+                  ]
                 }
               ]
             },
@@ -31916,7 +31924,7 @@
                     "fence",
                     "\"damage\"",
                     ">=",
-                    "2"
+                    "1"
                   ]
                 }
               ],
@@ -31928,7 +31936,7 @@
                   "parameters": [
                     "girlChar",
                     "Health",
-                    "boyChar.Health::Health()-15",
+                    "girlChar.Health::Health()-15",
                     ""
                   ]
                 },
